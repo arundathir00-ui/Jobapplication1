@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Job Notification App – Design System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Design system foundation for the Job Notification App – a calm, confident B2C SaaS interface."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Top Bar -->
+      <header class="top-bar">
+        <div class="top-bar__section top-bar__section--left">
+          <span class="app-name">Job Notification App</span>
+        </div>
+        <div class="top-bar__section top-bar__section--center">
+          <span class="progress-indicator" aria-label="Setup progress">
+            Step <span class="progress-indicator__current">1</span>
+            /
+            <span class="progress-indicator__total">4</span>
+          </span>
+        </div>
+        <div class="top-bar__section top-bar__section--right">
+          <span class="status-badge status-badge--idle" aria-live="polite">
+            Not Started
+          </span>
+        </div>
+      </header>
+
+      <!-- Context Header -->
+      <section class="context-header">
+        <div class="context-header__content">
+          <h1 class="context-header__title">
+            Establish the design foundation
+          </h1>
+          <p class="context-header__subtitle">
+            Define a stable visual system for the Job Notification App before
+            introducing product features or data.
+          </p>
+        </div>
+      </section>
+
+      <!-- Main Layout -->
+      <main class="app-main" aria-label="Design system workspace">
+        <div class="app-main__columns">
+          <!-- Primary Workspace (70%) -->
+          <section class="primary-workspace" aria-label="Core components">
+            <div class="section-block">
+              <header class="section-block__header">
+                <h2 class="section-block__title">Core tokens</h2>
+                <p class="section-block__description">
+                  Colors, typography, and spacing used across every surface of
+                  the app.
+                </p>
+              </header>
+
+              <div class="token-grid">
+                <article class="card token-card">
+                  <h3 class="token-card__title">Color system</h3>
+                  <p class="token-card__body">
+                    Four calm, functional colors with clear roles: background,
+                    text, accent, success, and warning.
+                  </p>
+                  <dl class="token-card__swatches">
+                    <div class="token-swatch">
+                      <dt class="token-swatch__label">Background</dt>
+                      <dd
+                        class="token-swatch__chip token-swatch__chip--background"
+                      >
+                        #F7F6F3
+                      </dd>
+                    </div>
+                    <div class="token-swatch">
+                      <dt class="token-swatch__label">Text</dt>
+                      <dd class="token-swatch__chip token-swatch__chip--text">
+                        #111111
+                      </dd>
+                    </div>
+                    <div class="token-swatch">
+                      <dt class="token-swatch__label">Accent</dt>
+                      <dd class="token-swatch__chip token-swatch__chip--accent">
+                        #8B0000
+                      </dd>
+                    </div>
+                    <div class="token-swatch">
+                      <dt class="token-swatch__label">Success</dt>
+                      <dd
+                        class="token-swatch__chip token-swatch__chip--success"
+                      >
+                        Muted green
+                      </dd>
+                    </div>
+                    <div class="token-swatch">
+                      <dt class="token-swatch__label">Warning</dt>
+                      <dd
+                        class="token-swatch__chip token-swatch__chip--warning"
+                      >
+                        Muted amber
+                      </dd>
+                    </div>
+                  </dl>
+                </article>
+
+                <article class="card token-card">
+                  <h3 class="token-card__title">Typography</h3>
+                  <p class="token-card__body">
+                    Serif headings and sans-serif body, set for calm scanning
+                    and long-form reading.
+                  </p>
+                  <div class="typography-demo">
+                    <p class="typography-demo__label">Heading example</p>
+                    <p class="typography-demo__heading">
+                      Confident hiring decisions, on time.
+                    </p>
+                    <p class="typography-demo__label typography-demo__label--spaced">
+                      Body example
+                    </p>
+                    <p class="typography-demo__body">
+                      Notifications are delivered consistently, with clear
+                      states and predictable behavior. No surprises, no noise.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="card token-card">
+                  <h3 class="token-card__title">Spacing scale</h3>
+                  <p class="token-card__body">
+                    Intentional whitespace using a fixed scale. No ad-hoc pixel
+                    values.
+                  </p>
+                  <ul class="spacing-list">
+                    <li class="spacing-list__item">
+                      <span class="spacing-list__chip spacing-list__chip--xs"
+                        >8px</span
+                      >
+                      <span class="spacing-list__label">Tight padding</span>
+                    </li>
+                    <li class="spacing-list__item">
+                      <span class="spacing-list__chip spacing-list__chip--sm"
+                        >16px</span
+                      >
+                      <span class="spacing-list__label">Default padding</span>
+                    </li>
+                    <li class="spacing-list__item">
+                      <span class="spacing-list__chip spacing-list__chip--md"
+                        >24px</span
+                      >
+                      <span class="spacing-list__label">Card gutters</span>
+                    </li>
+                    <li class="spacing-list__item">
+                      <span class="spacing-list__chip spacing-list__chip--lg"
+                        >40px</span
+                      >
+                      <span class="spacing-list__label">Section gaps</span>
+                    </li>
+                    <li class="spacing-list__item">
+                      <span class="spacing-list__chip spacing-list__chip--xl"
+                        >64px</span
+                      >
+                      <span class="spacing-list__label">Page margins</span>
+                    </li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+
+            <div class="section-block">
+              <header class="section-block__header">
+                <h2 class="section-block__title">Interactive elements</h2>
+                <p class="section-block__description">
+                  Buttons, inputs, and states with quiet, predictable
+                  interactions.
+                </p>
+              </header>
+
+              <div class="component-grid">
+                <article class="card component-card">
+                  <h3 class="component-card__title">Buttons</h3>
+                  <p class="component-card__body">
+                    Primary and secondary actions share the same radius, type
+                    scale, and motion profile.
+                  </p>
+                  <div class="button-row">
+                    <button class="button button--primary" type="button">
+                      Primary action
+                    </button>
+                    <button class="button button--secondary" type="button">
+                      Secondary action
+                    </button>
+                    <button class="button button--subtle" type="button">
+                      Tertiary action
+                    </button>
+                  </div>
+                </article>
+
+                <article class="card component-card">
+                  <h3 class="component-card__title">Inputs</h3>
+                  <p class="component-card__body">
+                    Clear labels, stable focus states, and no decorative
+                    chrome.
+                  </p>
+                  <form class="field-group" novalidate>
+                    <label class="field">
+                      <span class="field__label">Job title</span>
+                      <input
+                        type="text"
+                        class="field__input"
+                        placeholder="e.g. Product Manager"
+                      />
+                      <span class="field__hint">
+                        Use the language your candidates expect to see.
+                      </span>
+                    </label>
+                    <label class="field">
+                      <span class="field__label">Notification email</span>
+                      <input
+                        type="email"
+                        class="field__input field__input--error"
+                        value="jobs@company"
+                        aria-invalid="true"
+                      />
+                      <span class="field__message field__message--error">
+                        This email address looks incomplete. Add a domain like
+                        <span class="field__message-strong"
+                          >@company.com</span
+                        >.
+                      </span>
+                    </label>
+                  </form>
+                </article>
+
+                <article class="card component-card">
+                  <h3 class="component-card__title">States</h3>
+                  <p class="component-card__body">
+                    Error, success, and empty states clarify next steps without
+                    blaming the user.
+                  </p>
+                  <div class="state-stack">
+                    <div class="state-banner state-banner--error">
+                      <div class="state-banner__title">We couldn’t save this.</div>
+                      <div class="state-banner__body">
+                        The server did not confirm the change. Check your
+                        connection and try again. Your latest input is still in
+                        the form.
+                      </div>
+                    </div>
+                    <div class="state-banner state-banner--success">
+                      <div class="state-banner__title">
+                        Changes saved quietly.
+                      </div>
+                      <div class="state-banner__body">
+                        The latest configuration is live. You can adjust these
+                        settings at any time.
+                      </div>
+                    </div>
+                    <div class="empty-state">
+                      <div class="empty-state__title">
+                        No notification rules yet.
+                      </div>
+                      <div class="empty-state__body">
+                        Start with a single, clear rule. You can refine timing,
+                        channels, and audiences after you see the first results.
+                      </div>
+                      <button class="button button--primary" type="button">
+                        Create first rule
+                      </button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <!-- Secondary Panel (30%) -->
+          <aside
+            class="secondary-panel"
+            aria-label="Guidance and prompts"
+          >
+            <div class="section-block section-block--compact">
+              <header class="section-block__header">
+                <h2 class="section-block__title">Step overview</h2>
+                <p class="section-block__description">
+                  Use this panel to keep implementation aligned with the design
+                  system before wiring product logic.
+                </p>
+              </header>
+
+              <ol class="step-list">
+                <li class="step-list__item step-list__item--active">
+                  Align layout and tokens
+                </li>
+                <li class="step-list__item">Introduce core flows</li>
+                <li class="step-list__item">Connect real data</li>
+                <li class="step-list__item">Harden edge cases</li>
+              </ol>
+            </div>
+
+            <div class="section-block section-block--compact">
+              <header class="section-block__header">
+                <h2 class="section-block__title">Copyable prompt</h2>
+                <p class="section-block__description">
+                  Share this specification with teammates or tools. The content
+                  is stable and can be reused.
+                </p>
+              </header>
+
+              <div class="prompt-box">
+                <pre
+                  class="prompt-box__content"
+                  id="design-system-prompt"
+                >Job Notification App – Design System Baseline
+
+- Layout: Top bar, context header, 70/30 workspace split, proof footer.
+- Color: Off-white background, near-black text, deep red accent, muted green success, muted amber warning.
+- Typography: Serif headings, sans-serif body, 16–18px text, 1.6–1.8 line height.
+- Spacing: 8, 16, 24, 40, 64px only. No custom values.
+- Components: Cards with subtle borders only, consistent radius; solid primary button, outlined secondary; quiet input focus states.
+- Interaction: 150–200ms transitions, ease-in-out, no bounce or decorative motion.
+                </pre>
+                <div class="prompt-box__actions">
+                  <button
+                    class="button button--secondary"
+                    type="button"
+                    data-copy-target="#design-system-prompt"
+                  >
+                    Copy prompt
+                  </button>
+                  <button
+                    class="button button--subtle"
+                    type="button"
+                    data-status-toggle
+                  >
+                    Mark as in progress
+                  </button>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </main>
+
+      <!-- Proof Footer -->
+      <footer class="proof-footer" aria-label="Delivery checklist">
+        <div class="proof-footer__content">
+          <span class="proof-footer__label">Proof of work</span>
+          <ul class="checklist">
+            <li class="checklist__item">
+              <button
+                class="checklist__control"
+                type="button"
+                data-checklist-item="ui"
+              >
+                <span class="checklist__box" aria-hidden="true">□</span>
+                <span class="checklist__text">UI Built</span>
+              </button>
+            </li>
+            <li class="checklist__item">
+              <button
+                class="checklist__control"
+                type="button"
+                data-checklist-item="logic"
+              >
+                <span class="checklist__box" aria-hidden="true">□</span>
+                <span class="checklist__text">Logic Working</span>
+              </button>
+            </li>
+            <li class="checklist__item">
+              <button
+                class="checklist__control"
+                type="button"
+                data-checklist-item="test"
+              >
+                <span class="checklist__box" aria-hidden="true">□</span>
+                <span class="checklist__text">Test Passed</span>
+              </button>
+            </li>
+            <li class="checklist__item">
+              <button
+                class="checklist__control"
+                type="button"
+                data-checklist-item="deployed"
+              >
+                <span class="checklist__box" aria-hidden="true">□</span>
+                <span class="checklist__text">Deployed</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+

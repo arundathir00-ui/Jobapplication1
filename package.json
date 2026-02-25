@@ -1,0 +1,13 @@
+{
+  "name": "job-notification-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design system foundation for the Job Notification App – a calm, confident B2C SaaS interface.",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
+
